@@ -6,6 +6,7 @@ import { routing } from '@/i18n/routing'
 import '../globals.css'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 
 const baseUrl = 'https://adantar.vercel.app'
 
@@ -248,6 +249,7 @@ export default async function LocaleLayout({
           <main>{children}</main>
           <Footer locale={locale} />
         </NextIntlClientProvider>
+        <SpeedInsights />
       </body>
     </html>
   )
