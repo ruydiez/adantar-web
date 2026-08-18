@@ -214,6 +214,17 @@
     "h1_2": "starts here.",
     "p": "Tell us what you want to achieve. We design the rest.",
     "p_with_exp": "You've contacted us about {experience}. Tell us what you want to achieve. We design the rest.",
-    "direct": "Or write to us directly:"
+    "direct": "Or write to us directly:",
+    "form": {
+      "name": "Name *",
+      "email": "Email *",
+      "company": "Company / organisation",
+      "message": "Tell us what you have in mind *",
+      "submit": "Send",
+      "sending": "Sending...",
+      "success_h": "Received.",
+      "success_p": "We will be in touch shortly.",
+      "error": "Something went wrong. Write to us directly at"
+    }
   }
 }

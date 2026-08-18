@@ -214,6 +214,17 @@
     "h1_2": "empieza aquí.",
     "p": "Cuéntanos qué buscas lograr. Nosotros diseñamos el resto.",
     "p_with_exp": "Nos has contactado sobre {experience}. Cuéntanos qué buscas lograr. Nosotros diseñamos el resto.",
-    "direct": "O escríbenos directamente:"
+    "direct": "O escríbenos directamente:",
+    "form": {
+      "name": "Nombre *",
+      "email": "Email *",
+      "company": "Empresa / organización",
+      "message": "Cuéntanos qué tienes en mente *",
+      "submit": "Enviar",
+      "sending": "Enviando...",
+      "success_h": "Recibido.",
+      "success_p": "Nos pondremos en contacto contigo en breve.",
+      "error": "Ha ocurrido un error. Escríbenos directamente a"
+    }
   }
 }
