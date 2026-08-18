@@ -32,11 +32,11 @@ const nextConfig = {
             key:   'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.sanity.io",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.sanity.io https://va.vercel-scripts.com",
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
               "font-src 'self' https://fonts.gstatic.com",
               "img-src 'self' data: blob: https://cdn.sanity.io",
-              "connect-src 'self' https://*.sanity.io wss://*.sanity.io https://api.sanity.io",
+              "connect-src 'self' https://*.sanity.io wss://*.sanity.io https://api.sanity.io https://va.vercel-scripts.com",
               "frame-ancestors 'none'",
             ].join('; '),
           },
